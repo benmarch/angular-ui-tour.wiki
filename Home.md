@@ -1,1 +1,1 @@
-Welcome to the angular-ui-tour wiki!
+Sorry guy, bad action..
