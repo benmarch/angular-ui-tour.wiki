@@ -1,1 +1,1 @@
-Sorry guy, bad action..
+Wiki Home
